@@ -63,7 +63,7 @@
             },
 		   computed: {
 			   fastTickets() {
-				   return this.tickets.filter(t=> t.actual_speed - t.posted_speed >= 25)
+				   return this.tickets.filter(ticket => ticket.actual_speed - ticket.posted_speed >= 25)
 			   }
 		   }
             created() {      
